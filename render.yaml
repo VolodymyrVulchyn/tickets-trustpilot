@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: trustpilot-name-finder
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 trustpilot_web_app.py --host 0.0.0.0 --port $PORT --no-browser

@@ -1,0 +1,2 @@
+# This project currently uses only the Python standard library.
+# The file is kept for IDEs and future dependency additions.
